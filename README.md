@@ -816,6 +816,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0182-duplicate-emails](https://github.com/japneetkaur1019-netizen/Leetcode_Problems/tree/master/0182-duplicate-emails) |
+| [0511-game-play-analysis-i](https://github.com/japneetkaur1019-netizen/Leetcode_Problems/tree/master/0511-game-play-analysis-i) |
 | [0584-find-customer-referee](https://github.com/japneetkaur1019-netizen/Leetcode_Problems/tree/master/0584-find-customer-referee) |
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/japneetkaur1019-netizen/Leetcode_Problems/tree/master/0586-customer-placing-the-largest-number-of-orders) |
 | [0595-big-countries](https://github.com/japneetkaur1019-netizen/Leetcode_Problems/tree/master/0595-big-countries) |
