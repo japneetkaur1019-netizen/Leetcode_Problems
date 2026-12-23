@@ -5,7 +5,7 @@ class Solution {
         for(int num:nums){
             if(num==1){
                 count++;
-                maxlength=Math.max(maxlength,count);
+                maxlength=Math.max(count,maxlength);
             }
             else{
                 count=0;
